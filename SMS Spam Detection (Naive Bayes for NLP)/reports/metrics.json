@@ -1,0 +1,30 @@
+{
+  "best_params": {
+    "clf": "BernoulliNB",
+    "clf__alpha": 0.1,
+    "tfidf__binary": true,
+    "tfidf__min_df": 1,
+    "tfidf__ngram_range": [
+      1,
+      1
+    ]
+  },
+  "best_f1": 0.9490992223401564,
+  "cv_folds": 5,
+  "holdout_precision_spam": 1.0,
+  "holdout_recall_spam": 0.8993288590604027,
+  "holdout_f1_spam": 0.9469964664310954,
+  "holdout_accuracy": 0.9865470852017937,
+  "confusion_matrix": [
+    [
+      966,
+      0
+    ],
+    [
+      15,
+      134
+    ]
+  ],
+  "holdout_roc_auc": 0.9951991885169592,
+  "holdout_pr_auc": 0.986402810492336
+}
